@@ -34,7 +34,7 @@ export default function HomePage() {
       {/* Landing Page */}
       <section className="hidden sm:flex flex-col items-center text-center py-12 bg-gray-50 dark:bg-gray-900 flex-grow">
         <h1 className="text-[20px] md:text-[80px] font-bold mb-2 text-black dark:text-white">
-          Stati
+          Samson
           <span className="text-[#1848a0] dark:text-blue-400">
             Calcs
           </span>
